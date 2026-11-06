@@ -1,0 +1,19 @@
+{
+  "source_reference": "https://doi.org/10.1038/s41598-026-65444-1",
+  "upstream": {
+    "status": "BLOCKED_MISSING_UPSTREAM_FILES",
+    "required_missing": [
+      "original CAFARA source checkout",
+      "original authors lookup CSV"
+    ],
+    "meaning": "Exact published CAFARA numerical reproduction requires original physical model, source, original CSV and paper-matched RNG/settings; reconstruction does not qualify.",
+    "reference": "https://github.com/hlltnc/CAFARA_FARA_FINAL_MAJOR-REVISION"
+  },
+  "sequence": {
+    "status": "BLOCKED_SEQUENCE_NOT_INSTALLED",
+    "version": null,
+    "validation_level": "NOT_EXECUTED"
+  },
+  "all_external_validated": false,
+  "reason": "No full original-paper reproduction or full SeQUeNCe network/physical-protocol parity has been executed and compared. A source/lookup check or SeQUeNCe kernel chronology is not enough."
+}

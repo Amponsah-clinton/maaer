@@ -1,0 +1,12 @@
+T2=0.06 ms
+T2=0.12 ms
+T2=0.24 ms
+T2=0.48 ms
+T2=inf ms
+records 16000
+ t2_ms   baseline comparison  difference_pp       low     high  n
+  0.06 Static-EGR Memory-EGR         -1.375 -4.987621 2.237621 10
+  0.12 Static-EGR Memory-EGR         -1.875 -4.582313 0.832313 10
+  0.24 Static-EGR Memory-EGR         -1.375 -5.294305 2.544305 10
+  0.48 Static-EGR Memory-EGR          0.125 -1.872260 2.122260 10
+   inf Static-EGR Memory-EGR          0.000  0.000000 0.000000 10

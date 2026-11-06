@@ -1,0 +1,58 @@
+{
+  "date_utc": "2026-11-06T11:34:37.751091+00:00",
+  "mode": "full",
+  "status": "PASS",
+  "conclusion": "LOCAL_PASS_EXTERNAL_UNVERIFIED",
+  "elapsed_s": 44.983,
+  "stages": {
+    "main_simulation": {
+      "status": "PASS",
+      "exit_code": 0,
+      "elapsed_s": 18.968,
+      "log": "validation/logs/main_simulation.log"
+    },
+    "load_sweep": {
+      "status": "PASS",
+      "exit_code": 0,
+      "elapsed_s": 6.894,
+      "log": "validation/logs/load_sweep.log"
+    },
+    "numeric_audit": {
+      "status": "PASS",
+      "exit_code": 0,
+      "elapsed_s": 1.595,
+      "log": "validation/logs/numeric_audit.log"
+    },
+    "independent_density_oracle": {
+      "status": "PASS",
+      "exit_code": 0,
+      "elapsed_s": 1.598,
+      "log": "validation/logs/independent_density_oracle.log"
+    },
+    "pytest": {
+      "status": "PASS",
+      "exit_code": 0,
+      "elapsed_s": 4.024,
+      "log": "validation/logs/pytest.log"
+    },
+    "figures": {
+      "status": "PASS",
+      "exit_code": 0,
+      "elapsed_s": 9.115,
+      "log": "validation/logs/figures.log"
+    },
+    "output_integrity": {
+      "status": "PASS",
+      "exit_code": 0,
+      "elapsed_s": 2.054,
+      "log": "validation/logs/output_integrity.log"
+    },
+    "external_gates": {
+      "status": "PASS",
+      "exit_code": 0,
+      "elapsed_s": 0.733,
+      "log": "validation/logs/external_gates.log"
+    }
+  },
+  "scope": "reconstructed stochastic model; not a replication of the original CAFARA figures unless original-source parity independently established"
+}

@@ -1,0 +1,19 @@
+{
+  "status": "PASS computational consistency",
+  "n_request_policy_records": 16000,
+  "n_seed_summaries": 200,
+  "n_confidence_intervals": 200,
+  "n_paired_contrasts": 20,
+  "nonequivalence_issues": "No upstream CAFARA full-run parity; no SeQUeNCe network-model validation",
+  "events": {
+    "raw_generation_attempts": 40850,
+    "purification_failures": 14,
+    "swapping_failures": 637,
+    "contended_admissions": 3282,
+    "rejected_requests": 1460
+  },
+  "infinite_memory_parity_comparisons": {
+    "Memory-EGR": 800,
+    "Memory-goodput": 800
+  }
+}

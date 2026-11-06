@@ -1,0 +1,13 @@
+# Figure legends — Matplotlib exports only
+
+**Figure 1.** Matched-objective comparison of four routing policies as quantum-memory coherence time varies: (a) quality-compliant delivery over offered requests; (b) request admission; (c) accepted but quality-failing requests as a percentage of *offered* requests; (d) actually simulated raw elementary-generation attempts per offered request. Mean and unadjusted two-sided 95% Student-t confidence intervals over ten independent seeded synthetic topologies. `∞` represents disabling memory phase dephasing.
+
+**Figure 2.** Paired improvements attributable to memory-age information *within the same objective* for (a) minimum feasible BBPSSW purification with maximum predicted EGR and (b) the goodput optimization objective. Lines are mean policy differences in delivered requests (percentage points); bars show paired Student-t 95% intervals across ten topologies. Zero is the no-difference reference. Some confidence intervals include zero.
+
+**Figure 3.** Outcomes for each offered request under four policies at four finite T2 settings. Mutually exclusive statuses (quality-compliant, final-quality failure, stochastic swap failure, deadline missed, and not admitted) sum to 100% per policy / panel. Percentages derived from 800 offered requests per policy per coherence setting. Label abbreviations: S=static, M=memory-aware, GP=goodput objective.
+
+**Figure 4.** Offered-load sensitivity of (a) quality-compliant delivery, (b) admission rejection and (c) link-channel waiting. Five independent network seeds with fifty offers per seed in each intensity condition; bars show unadjusted Student-t 95% intervals. Request intensities are stress-test parameters, not measured deployment traffic.
+
+**Figure 5.** Final fidelity and relative entropy of coherence of states that successfully completed the swapping stage at T2=0.12 ms. Each marker represents one actual sampled policy-request outcome. The vertical and horizontal dotted reference lines indicate configured thresholds F≥0.78 and REC≥0.60. Failure states plotted here include those failing either quality criterion; rejected requests or swap failures have no resulting quantum state and are excluded.
+
+**Figure 6.** Final fidelity and relative entropy of coherence of states conditional on successful swapping, shown as the mean over seeded topology-level means with two-sided 95% Student-t intervals. Since these means are conditional on swapping success and admission, they should not be interpreted without Figure 1's offered-request delivery and admission denominators. These states follow the one-sided memory dephasing model; comparison with the non-Werner original CAFARA M=0 model remains outstanding.

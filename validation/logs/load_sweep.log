@@ -1,0 +1,6 @@
+Finished load 1.4 requests/ms
+Finished load 15 requests/ms
+Finished load 60 requests/ms
+Finished load 120 requests/ms
+Finished load 240 requests/ms
+Saved 100 rows to /mnt/data/CAFARA_Repaired_Research_Pipeline_2026-11-06/results/data/load_sweep.csv

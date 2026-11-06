@@ -1,0 +1,33 @@
+{
+  "release_utc": "2026-11-06T11:36:17.541910+00:00",
+  "local_model": {
+    "status": "PASS",
+    "complete_run_seconds": 44.983,
+    "stages": [
+      "main_simulation",
+      "load_sweep",
+      "numeric_audit",
+      "independent_density_oracle",
+      "pytest",
+      "figures",
+      "output_integrity",
+      "external_gates"
+    ],
+    "unit_tests": 12,
+    "records": 16000,
+    "load_sweep_rows": 100,
+    "figures": 6
+  },
+  "upstream_cafara": {
+    "status": "BLOCKED",
+    "reason": [
+      "original CAFARA source checkout",
+      "original authors lookup CSV"
+    ]
+  },
+  "sequence": {
+    "status": "NOT_EXECUTED",
+    "reason": "BLOCKED_SEQUENCE_NOT_INSTALLED"
+  },
+  "scope": "The local pipeline passes; this is NOT original published CAFARA replication or independent SeQUeNCe network validation."
+}

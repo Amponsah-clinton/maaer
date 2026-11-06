@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "request_records": 16000,
+  "per_seed_rows": 200,
+  "summary_rows": 200,
+  "paired_rows": 20,
+  "load_rows": 100,
+  "verified_figures": 6,
+  "formats_per_figure": [
+    "png",
+    "svg",
+    "pdf"
+  ]
+}

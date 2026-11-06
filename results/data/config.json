@@ -1,0 +1,32 @@
+{
+  "params": {
+    "seeds": 10,
+    "requests": 80,
+    "nodes": 12,
+    "rate_per_ms": 60.0,
+    "max_rounds": 2,
+    "max_paths": 3,
+    "max_edge_queue": 2,
+    "t1_ms": 2.0,
+    "t2_values": [
+      0.06,
+      0.12,
+      0.24,
+      0.48,
+      Infinity
+    ],
+    "f_min": 0.78,
+    "c_min": 0.6,
+    "swap_prob": 0.96,
+    "pur_time_us": 6.0,
+    "base_prep_us": 16.0,
+    "max_deadline_ms": 2.5,
+    "raw_budget": 400,
+    "forecast_samples": 24,
+    "source_fidelity": 0.985,
+    "seed_base": 31091
+  },
+  "model": "matched, stochastic Werner-twirled reconstruction, not original CAFARA",
+  "sampling_unit": "network seed",
+  "source": "new independent execution, not previous study results"
+}

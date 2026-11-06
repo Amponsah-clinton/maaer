@@ -1,0 +1,97 @@
+
+===== MAIN_SIMULATION =====
+T2=0.06 ms
+T2=0.12 ms
+T2=0.24 ms
+T2=0.48 ms
+T2=inf ms
+records 16000
+ t2_ms   baseline comparison  difference_pp       low     high  n
+  0.06 Static-EGR Memory-EGR         -1.375 -4.987621 2.237621 10
+  0.12 Static-EGR Memory-EGR         -1.875 -4.582313 0.832313 10
+  0.24 Static-EGR Memory-EGR         -1.375 -5.294305 2.544305 10
+  0.48 Static-EGR Memory-EGR          0.125 -1.872260 2.122260 10
+   inf Static-EGR Memory-EGR          0.000  0.000000 0.000000 10
+
+===== LOAD_SWEEP =====
+Finished load 1.4 requests/ms
+Finished load 15 requests/ms
+Finished load 60 requests/ms
+Finished load 120 requests/ms
+Finished load 240 requests/ms
+Saved 100 rows to /mnt/data/CAFARA_Repaired_Research_Pipeline_2026-11-06/results/data/load_sweep.csv
+
+===== NUMERIC_AUDIT =====
+{
+  "status": "PASS computational consistency",
+  "n_request_policy_records": 16000,
+  "n_seed_summaries": 200,
+  "n_confidence_intervals": 200,
+  "n_paired_contrasts": 20,
+  "nonequivalence_issues": "No upstream CAFARA full-run parity; no SeQUeNCe network-model validation",
+  "events": {
+    "raw_generation_attempts": 40850,
+    "purification_failures": 14,
+    "swapping_failures": 637,
+    "contended_admissions": 3282,
+    "rejected_requests": 1460
+  },
+  "infinite_memory_parity_comparisons": {
+    "Memory-EGR": 800,
+    "Memory-goodput": 800
+  }
+}
+
+===== INDEPENDENT_DENSITY_ORACLE =====
+{'num_random_tests': 80, 'max_phase_channel_density_error': 1.6653345369377348e-16, 'max_two_link_swapping_density_error': 1.6653345369377348e-16}
+
+===== PYTEST =====
+.........                                                                [100%]
+9 passed in 1.40s
+
+===== FIGURES =====
+Rendered six figures to /mnt/data/CAFARA_Repaired_Research_Pipeline_2026-11-06/results/figures
+
+===== OUTPUT_INTEGRITY =====
+{
+  "status": "PASS",
+  "request_records": 16000,
+  "per_seed_rows": 200,
+  "summary_rows": 200,
+  "paired_rows": 20,
+  "load_rows": 100,
+  "verified_figures": 6,
+  "formats_per_figure": [
+    "png",
+    "svg",
+    "pdf"
+  ]
+}
+
+===== EXTERNAL_GATES =====
+{
+  "source_reference": "https://doi.org/10.1038/s41598-026-65444-1",
+  "upstream": {
+    "status": "BLOCKED_MISSING_UPSTREAM_FILES",
+    "required_missing": [
+      "original CAFARA source checkout",
+      "original authors lookup CSV"
+    ],
+    "meaning": "Exact published CAFARA numerical reproduction requires original physical model, source, original CSV and paper-matched RNG/settings; reconstruction does not qualify.",
+    "reference": "https://github.com/hlltnc/CAFARA_FARA_FINAL_MAJOR-REVISION"
+  },
+  "sequence": {
+    "status": "BLOCKED_SEQUENCE_NOT_INSTALLED",
+    "version": null,
+    "validation_level": "NOT_EXECUTED"
+  },
+  "all_external_validated": false,
+  "reason": "No full original-paper reproduction or full SeQUeNCe network/physical-protocol parity has been executed and compared. A source/lookup check or SeQUeNCe kernel chronology is not enough."
+}
+
+{
+  "status": "PASS",
+  "conclusion": "LOCAL_PASS_EXTERNAL_UNVERIFIED",
+  "elapsed_s": 46.085,
+  "report": "/mnt/data/CAFARA_Repaired_Research_Pipeline_2026-11-06/validation/pipeline_results.json"
+}
